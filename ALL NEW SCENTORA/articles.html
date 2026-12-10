@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Articles - SCENTORA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">SCENTORA.</a>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="guide.html">Fragrance Guide</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <p class="subtitle">THE SCENTORA JOURNAL</p>
+        <h1>Explore Our Stories.</h1>
+        <p>
+            Discover fragrance stories, perfume reviews,
+            and everything about the world of scents.
+        </p>
+    </section>
+
+    <section class="blog-section">
+
+        <div class="blog-controls">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search articles..."
+            >
+
+            <select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="guide">Perfume Guide</option>
+    <option value="tips">Fragrance Tips</option>
+    <option value="review">Perfume Review</option>
+    <option value="fresh">Fresh & Citrus</option>
+    <option value="woody">Woody & Warm</option>
+    <option value="floral">Floral & Soft</option>
+</select>
+        </div>
+
+        <div class="article-grid" id="blogContainer">
+
+    <!-- ARTICLE 1 -->
+    <article class="article-card" data-category="guide">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=800" alt="Perfume bottle">
+
+        <div class="article-info">
+            <span>PERFUME GUIDE</span>
+            <h3>Getting to Know Different Fragrance Families</h3>
+            <p>Learn about floral, woody, fresh, and oriental fragrances.</p>
+            <a href="article-detail.html?id=1">Read More →</a>
+        </div>
+    </article>
+
+    <!-- ARTICLE 2 -->
+    <article class="article-card" data-category="tips">
+        <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800" alt="Perfume collection">
+
+        <div class="article-info">
+            <span>FRAGRANCE TIPS</span>
+            <h3>How to Make Your Perfume Last Longer</h3>
+            <p>Simple tips to enjoy your favorite fragrance throughout the day.</p>
+            <a href="article-detail.html?id=2">Read More →</a>
+        </div>
+    </article>
+
+    <!-- ARTICLE 3 -->
+    <article class="article-card" data-category="review">
+        <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=800" alt="Fragrance bottle">
+
+        <div class="article-info">
+            <span>PERFUME REVIEW</span>
+            <h3>Exploring the World of Modern Perfumes</h3>
+            <p>Discover what makes different fragrance styles unique.</p>
+            <a href="article-detail.html?id=3">Read More →</a>
+        </div>
+    </article>
+
+    <!-- ARTICLE 4 -->
+    <article class="article-card" data-category="fresh">
+        <img src="https://imperian.co.uk/cdn/shop/files/fresh-as-citrus-perfume-100ml-edp-fragrance-world-3-100290771.jpg?v=1713047855&width=493" alt="Fresh perfume">
+
+        <div class="article-info">
+            <span>FRESH & CITRUS</span>
+            <h3>Fresh Scents for Everyday</h3>
+            <p>Discover refreshing fragrance styles for everyday use.</p>
+            <a href="article-detail.html?id=4">Read More →</a>
+        </div>
+    </article>
+
+    <!-- ARTICLE 5 -->
+    <article class="article-card" data-category="woody">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS150XyuR5qGaGWjDt9VuulFCNlrDy0ojhLz7Q5cBsMmw&s=10" alt="Woody perfume">
+
+        <div class="article-info">
+            <span>WOODY & WARM</span>
+            <h3>Exploring Warm Fragrances</h3>
+            <p>Explore warm and earthy characteristics of woody fragrances.</p>
+            <a href="article-detail.html?id=5">Read More →</a>
+        </div>
+    </article>
+
+    <!-- ARTICLE 6 -->
+    <article class="article-card" data-category="floral">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCVqjMoS-3lC0lDn2a3yYDEt4nlu8xUV9NKCSrom64bw&s=10" alt="Floral perfume">
+
+        <div class="article-info">
+            <span>FLORAL & SOFT</span>
+            <h3>The Beauty of Floral Perfumes</h3>
+            <p>Learn about the different characteristics of floral fragrances.</p>
+            <a href="article-detail.html?id=6">Read More →</a>
+        </div>
+    </article>
+
+</div>
+
+        <p id="emptyMessage" hidden>
+            No articles found.
+        </p>
+
+    </section>
+</main>
+
+
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h2>SCENTORA.</h2>
+            <p>
+                Every scent tells a story.
+                Discover the world of fragrance with us.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="articles.html">Articles</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="guide.html">Fragrance Guide</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 SCENTORA. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
